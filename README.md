@@ -1,30 +1,59 @@
-# Python Security Enhancement Project
+Python Security Enhancement Project
 
-## Project Name
+Project Name
+
 Secure Student Record Manager
 
-## Objective
-To improve Python application security by identifying and fixing common vulnerabilities.
+Objective
 
-## Technologies Used
+To improve Python application security by identifying and preventing common security vulnerabilities.
+
+Technologies Used
+
 - Python
 - SQLite Database
 - Visual Studio Code
+- Python Unittest
 
-## Security Features
-1. SQL Injection Prevention
-2. Input Validation
-3. Password Hashing
-4. Secure Database Operations
-5. Error Handling
+Security Features
 
-## Testing
-Security testing is performed using Python unittest.
+1. Password Hashing: Uses PBKDF2-HMAC-SHA256 to securely hash passwords.
+2. Random Salt: Uses a unique random salt for password security.
+3. SQL Injection Prevention: Uses parameterized SQL queries.
+4. Input Validation: Validates student names and marks.
+5. Secure Authentication: Provides admin registration and login.
+6. Password Verification: Uses secure password comparison.
 
-## Files
-- app.py
-- test_app.py
-- README.md
+Project Features
 
-## Conclusion
-This project demonstrates secure coding practices and improves the security of a Python application.
+- Add student records.
+- View student records.
+- Delete student records.
+- Admin login authentication.
+- Store records using SQLite database.
+
+Testing
+
+The project includes 6 unit tests using Python's unittest framework.
+
+To run the tests:
+
+python -m unittest -v test_app.py
+
+How to Run
+
+1. Install Python.
+2. Open the project folder in VS Code.
+3. Run the following command:
+
+python app.py
+
+Project Files
+
+- "app.py" – Main application.
+- "test_app.py" – Unit testing file.
+- "README.md" – Project documentation.
+
+Conclusion
+
+This project demonstrates important Python security practices, including password hashing, input validation, secure authentication, and SQL injection prevention.
